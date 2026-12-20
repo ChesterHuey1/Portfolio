@@ -1,14 +1,12 @@
 import React from 'react';
 import { Github, Linkedin, Mail, MapPin } from 'lucide-react';
 import pfp from './assets/pfp.png';
-import MelodyMap from './assets/MelodyMap.png';
-import StyleSwipe from './assets/StyleSwipe.png';
-import FantasyGridiron from './assets/FantasyGridiron.png';
-import Weather_Way from './assets/Weather_Way.png';
-import Powell from './assets/Powell.png';
+import Coherent from './assets/Coherent.png';
+import ACM from './assets/ACM.png';
 import SF_State from './assets/SF_State.png';
-import Ivern from './assets/Ivern.png';
 import Delaget from './assets/Delaget.jpeg';
+import GolfSwing from './assets/GolfSwing.png';
+import Pinpoint from './assets/Pinpoint.png';
 
 // Navbar Component
 const Navbar = () => {
@@ -71,7 +69,7 @@ const About = () => {
               </div>
               <div className="flex gap-3 pt-2">
                 <a
-                  href="mailto:youremail@gmail.com"
+                  href="mailto:chesterhuey01@gmail.com"
                   className="text-gray-600 hover:text-gray-900 transition-colors"
                   title="Email"
                 >
@@ -103,13 +101,19 @@ const About = () => {
             <h2 className="text-3xl font-bold text-gray-900 mb-6">About me</h2>
             <div className="space-y-4 text-gray-700 leading-relaxed">
               <p>
-                I am a Computer Science student passionate about building impactful products to make people's lives better with software
+                I'm a Computer Science graduate from UC San Diego and a full-stack developer. I build web applications end to end, from React and TypeScript front ends to Node.js APIs and databases.
               </p>
               <p>
-              I develop full-stack web applications with a focus on building reliable, responsive front-end interfaces that simplify complex ideas. I'm also interested in applying AI and deep learning to create smarter, data-driven web solutions that enhance functionality and interactivity.
+                At Coherent, I owned the upgrade of a core engineering tool that teams across the company depend on every day. I sat down with the senior engineers who use it, learned how they actually work, and reshaped the tool around their day. I also brought AI into the team's workflow, building agents and automated reviews that catch mistakes before they reach production.
               </p>
               <p>
-                I am actively pursuing opportunities in Software Engineering, and am eager to showcase my skills and gain insights into industry-standard practices.
+                What I enjoy most is building software that real people use. I like talking with users, turning what I hear into a clean design, and shipping it. I'm especially excited about AI tools that take repetitive work off people's plates so they can focus on the hard problems.
+              </p>
+              <p>
+                I'm looking for full-time Software Engineering roles.
+              </p>
+              <p>
+                I love golfing and playing badminton, and I watch a lot of baseball. I'm also a big video gamer.
               </p>
             </div>
           </div>
@@ -123,34 +127,57 @@ const About = () => {
 const Experience = () => {
   const experiences = [
     {
-      id: 1,
-      company: 'Ivern',
-      role: 'Chief Technology Officer',
-      duration: 'January 2024 - Present',
-      location: 'San Francisco, CA',
-      description: 'Led development of internal knowledge aggregator tool unifying Google Drive, Microsoft (Outlook/OneDrive), and Slack. Reduced search time by 50% through centralized indexing and OAuth integration across platforms.',
-      achievements: [],
-      logo: Ivern
+      id: 'coherent',
+      company: 'Coherent Corp.',
+      role: 'Software Engineering Intern',
+      duration: 'June 2026 - September 2026',
+      location: 'Fremont, CA',
+      achievements: [
+        'Migrated an optical transceiver test IDE from CMIS 4.0 to 5.4 in C#/.NET, replacing hard-coded lane counts and the FEC error histogram so 3,000+ engineers could test next-gen modules with lane banking',
+        'Redesigned 10+ Test IDE screens based on feedback from weekly demos to principal engineers, letting engineers configure all lanes at once instead of one by one and cutting setup time by 50%',
+        'Built a C#/.NET dashboard that shows hardware faults across all 32 data channels of a network device at once',
+        'Automated CMIS 5.4 checks on memory-map commits in Bamboo CI via the OpenAI API, catching 10+ mismatches',
+      ],
+      logo: Coherent,
     },
     {
-      id: 2,
-      company: 'San Francisco State University - Mobile and Intelligent Computing Lab',
+      id: 'acm',
+      company: 'UCSD Association for Computing Machinery',
+      role: 'Student Developer',
+      duration: 'September 2024 - June 2025',
+      location: 'San Diego, CA',
+      achievements: [
+        'Rebuilt the Hack School site in Next.js, TypeScript, and MDX, cutting load times by 30% for ~200 weekly visitors',
+        'Built an events calendar and resource hub that 50+ students used each week to follow workshops and review at home',
+        'Automated Discord and email announcements for 150+ events with a Node.js bot, saving officers 3+ hours a week',
+      ],
+      logo: ACM,
+    },
+    {
+      id: 'sfsu',
+      company: 'San Francisco State University, Mobile and Intelligent Computing Lab',
       role: 'Research Assistant',
       duration: 'June 2023 - August 2023',
       location: 'San Francisco, CA',
-      description: 'Deployed 8-bit quantized MobileNetV2 CNN on Sony Spresense microcontroller with PyTorch, achieving 85% accuracy on 500K+ images. Customized L1-norm pruning to reduce model size by 70% and latency by 60%.',
-      achievements: [],
-      logo: SF_State
+      achievements: [
+        'Implemented a MobileNetV2 CNN on a Sony Spresense MCU in PyTorch, reaching 85% accuracy on 500K samples',
+        'Optimized MobileNetV2 with L1-norm pruning, cutting model size by 70% and making inference 2.5x faster',
+        'Deployed custom C firmware to the Sony Spresense using the Sony SDK, enabling real-time image processing',
+      ],
+      logo: SF_State,
     },
     {
-      id: 3,
+      id: 'delaget',
       company: 'Delaget',
-      role: 'Software Development Consultant',
+      role: 'Software Engineering Intern',
       duration: 'February 2023 - March 2023',
       location: 'San Francisco, CA',
-      description: 'Developed interactive dashboards with React and Chart.js for restaurant owners to visualize sales, staffing, and inventory data. Cleaned and normalized API responses for consistency.',
-      achievements: [],
-      logo: Delaget
+      achievements: [
+        'Built a React and D3.js dashboard used by owners of 100+ restaurant chains to compare sales and profit by location',
+        'Charted profit, peak hours, and top sellers from 5M+ data points, showing which items sell better in certain areas',
+        'Combined sales data from REST APIs, CSV, and JSON files into one clean dataset so owners saw accurate numbers',
+      ],
+      logo: Delaget,
     },
   ];
 
@@ -172,14 +199,32 @@ const Experience = () => {
                 <div className="flex justify-between items-start mb-2">
                   <div>
                     <h3 className="text-xl font-bold text-gray-900">{exp.role}</h3>
-                    <p className="text-gray-700 font-medium">{exp.company}</p>
+                    <p className="text-gray-700 font-medium">
+                      {exp.link ? (
+                        <a
+                          href={exp.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 hover:underline"
+                        >
+                          {exp.company}
+                          <Github size={16} />
+                        </a>
+                      ) : (
+                        exp.company
+                      )}
+                    </p>
                   </div>
                   <div className="text-right">
                     <p className="text-sm text-gray-600">{exp.duration}</p>
                     <p className="text-sm text-gray-500">{exp.location}</p>
                   </div>
                 </div>
-                <p className="text-gray-700 mt-3 leading-relaxed">{exp.description}</p>
+                <ul className="list-disc pl-5 mt-3 space-y-2 text-gray-700 leading-relaxed">
+                  {exp.achievements.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
               </div>
             </div>
           ))}
@@ -193,54 +238,34 @@ const Experience = () => {
 const Projects = () => {
   const projects = [
     {
-      id: 1,
-      title: 'Melody Map',
-      duration: 'March 2025 - June 2025',
+      id: 'golf',
+      title: 'Golf Swing Analyzer',
+      duration: 'December 2026',
       description:
-        'Playlist optimization tool using Spotify API, HTML, CSS, and JavaScript. Analyzes user mood and top tracks to generate personalized music recommendations with CI/CD via GitHub Actions.',
-      image: MelodyMap,
-      tags: ['React','JavaScript', 'Spotify API', 'GitHub Actions', 'CI/CD'],
-      githubLink: 'https://github.com/ChesterHuey1/',
+        'Upload a golf swing video and get coach notes in plain words on what went wrong. The backend tracks your body with MediaPipe at 80 fps, finds each swing in the clip, and compares it to a pro. It is hosted on Modal.',
+      image: GolfSwing,
+      tags: ['React', 'TypeScript', 'Vite', 'Python', 'FastAPI', 'MediaPipe', 'Modal'],
+      liveLink: 'https://chesterhuey1--golf-swing-web.us-east.modal.run',
+      githubLink: 'https://github.com/ChesterHuey1/golf-swing-analyzer',
     },
     {
-      id: 2,
-      title: 'Style Swipe',
-      duration: 'October 2024 - December 2024',
+      id: 'pinpoint',
+      title: 'Reel Route (Instagram Travel Planner)',
+      duration: 'October 2026 - Present',
       description:
-        'Fashion social media platform with TypeScript and Tailwind CSS. Express API integration, and E2E testing using Playwright.',
-      image: StyleSwipe,
-      tags: ['React','TypeScript', 'Node.js', 'MongoDB','Express', 'Tailwind CSS'],
-      githubLink: 'https://github.com/ChesterHuey1/',
+        'A group trip planner in React and FastAPI. Friends send Instagram Reels to a bot, DeepSeek identifies each place, and everyone gets one shared itinerary. Google OR-Tools plans each day\'s fastest route in under 2 seconds.',
+      image: Pinpoint,
+      tags: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'DeepSeek', 'Google OR-Tools', 'Instagram API'],
+      githubLink: 'https://github.com/ChesterHuey1/Social-Media-Itinerary',
     },
     {
-      id: 3,
-      title: 'Fantasy Face-off',
-      duration: 'August 2023 - November 2023',
+      id: 'mic-lab',
+      title: 'On-Device CNN Research (MIC Lab)',
+      duration: 'June 2023 - August 2023',
       description:
-        'React-based fantasy sports app with interactive player cards, leaderboards, and live score updates. Integrated RESTful sports APIs with responsive CSS Grid/Flexbox UI.',
-      image: FantasyGridiron,
-      tags: ['React', 'RESTful API', 'JavaScript'],
-      githubLink: 'https://github.com/ChesterHuey1/',
-    },
-    {
-      id: 4,
-      title: 'Google CSSI - Weather Trip Planner',
-      duration: 'May 2022 - July 2022',
-      description:
-        'Built weather-aware trip planner with HTML, CSS, and JavaScript. Scraped travel websites using Node.js and Cheerio, integrated OpenWeatherMap API for weather-based scheduling.',
-      image: Weather_Way,
-      tags: ['JavaScript', 'HTML', 'CSS', 'Node.js', 'Cheerio', 'OpenWeatherMap API'],
-      githubLink: 'https://github.com/ChesterHuey1/',
-    },
-    {
-      id: 5,
-      title: 'Powell Bowell',
-      duration: 'January 2025',
-      description:
-        'Developed a Restaurant picker for food near UC San Diego Campus with the ability to randomize or query certain foods',
-      image: Powell,
-      tags: ['HTML', 'CSS', 'JavaScript','Github Actions', 'Linting', 'Jest', 'PlayWright'],
-      githubLink: 'https://github.com/ChesterHuey1/',
+        'Research at SF State\'s Mobile and Intelligent Computing Lab on running a MobileNetV2 CNN on a Sony Spresense microcontroller. It reached 85% accuracy on 500K samples, and L1-norm pruning cut model size by 70% with 2.5x faster inference.',
+      tags: ['Python', 'PyTorch', 'C', 'Sony Spresense SDK', 'L1-norm pruning', 'MobileNetV2'],
+      githubLink: 'https://github.com/ChesterHuey1/On-Device-Computer-Vsion-CNN',
     },
   ];
 
@@ -254,12 +279,16 @@ const Projects = () => {
               key={project.id}
               className="bg-white rounded-lg overflow-hidden border border-gray-200 hover:shadow-lg transition-shadow"
             >
-              <div className="aspect-video bg-gray-100 overflow-hidden">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover"
-                />
+              <div className="aspect-video bg-gray-100 overflow-hidden flex items-center justify-center">
+                {project.image ? (
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-full object-cover"
+                  />
+                ) : (
+                  <span className="text-2xl font-bold text-gray-400">{project.title}</span>
+                )}
               </div>
               <div className="p-6">
                 <div className="flex justify-between items-start mb-2">
@@ -286,6 +315,16 @@ const Projects = () => {
                     </span>
                   ))}
                 </div>
+                <div className="flex gap-4 mt-4 text-sm font-semibold">
+                  <a href={project.githubLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-gray-900 hover:underline">
+                    <Github size={16} /> GitHub
+                  </a>
+                  {project.liveLink && (
+                    <a href={project.liveLink} target="_blank" rel="noopener noreferrer" className="text-gray-900 hover:underline">
+                      Live app
+                    </a>
+                  )}
+                </div>
               </div>
             </div>
           ))}
@@ -301,7 +340,7 @@ const Footer = () => {
     <footer className="py-8 bg-gray-50 border-t border-gray-200">
       <div className="max-w-5xl mx-auto px-6 text-center">
         <p className="text-gray-600 text-sm">
-          © 2024 Chester Huey: Built with React & Tailwind CSS.
+          © 2026 Chester Huey: Built with React & Tailwind CSS.
         </p>
       </div>
     </footer>
