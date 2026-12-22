@@ -242,20 +242,18 @@ const Projects = () => {
       title: 'Golf Swing Analyzer',
       duration: 'December 2026',
       description:
-        'Upload a golf swing video and get coach notes in plain words on what went wrong. The backend tracks your body with MediaPipe at 80 fps, finds each swing in the clip, and compares it to a pro. It is hosted on Modal.',
+        'Upload a golf swing video and get coach notes in plain words on what went wrong. It finds each swing in the clip, tracks your body with MediaPipe at 80 fps, and compares it to a pro. Everything runs in the browser, so your video never leaves your device.',
       image: GolfSwing,
-      tags: ['React', 'TypeScript', 'Vite', 'Python', 'FastAPI', 'MediaPipe', 'Modal'],
-      liveLink: 'https://chesterhuey1--golf-swing-web.us-east.modal.run',
-      githubLink: 'https://github.com/ChesterHuey1/golf-swing-analyzer',
+      tags: ['React', 'TypeScript', 'Vite', 'MediaPipe'],
     },
     {
       id: 'pinpoint',
       title: 'Reel Route (Instagram Travel Planner)',
       duration: 'October 2026 - Present',
       description:
-        'A group trip planner in React and FastAPI. Friends send Instagram Reels to a bot, DeepSeek identifies each place, and everyone gets one shared itinerary. Google OR-Tools plans each day\'s fastest route in under 2 seconds.',
+        'A group trip planner in React and FastAPI. Friends send Instagram Reels to a bot, the bot finds each place from the caption, and everyone gets one shared itinerary. Google OR-Tools plans each day\'s fastest route in under 2 seconds.',
       image: Pinpoint,
-      tags: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'DeepSeek', 'Google OR-Tools', 'Instagram API'],
+      tags: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'Google OR-Tools', 'Instagram API'],
       githubLink: 'https://github.com/ChesterHuey1/Social-Media-Itinerary',
     },
     {
@@ -293,14 +291,18 @@ const Projects = () => {
               <div className="p-6">
                 <div className="flex justify-between items-start mb-2">
                   <h3 className="text-xl font-bold text-gray-900">
-                    <a
-                      href={project.githubLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:underline"
-                    >
-                      {project.title}
-                    </a>
+                    {project.githubLink ? (
+                      <a
+                        href={project.githubLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline"
+                      >
+                        {project.title}
+                      </a>
+                    ) : (
+                      project.title
+                    )}
                   </h3>
                   <span className="text-xs text-gray-500">{project.duration}</span>
                 </div>
@@ -315,16 +317,11 @@ const Projects = () => {
                     </span>
                   ))}
                 </div>
-                <div className="flex gap-4 mt-4 text-sm font-semibold">
-                  <a href={project.githubLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-gray-900 hover:underline">
+                {project.githubLink && (
+                  <a href={project.githubLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 mt-4 text-sm font-semibold text-gray-900 hover:underline">
                     <Github size={16} /> GitHub
                   </a>
-                  {project.liveLink && (
-                    <a href={project.liveLink} target="_blank" rel="noopener noreferrer" className="text-gray-900 hover:underline">
-                      Live app
-                    </a>
-                  )}
-                </div>
+                )}
               </div>
             </div>
           ))}
