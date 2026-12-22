@@ -7,6 +7,7 @@ import SF_State from './assets/SF_State.png';
 import Delaget from './assets/Delaget.jpeg';
 import GolfSwing from './assets/GolfSwing.png';
 import Pinpoint from './assets/Pinpoint.png';
+import Spresense from './assets/Spresense.jpg';
 
 // Navbar Component
 const Navbar = () => {
@@ -52,7 +53,7 @@ const About = () => {
     <section id="about" className="pt-24 pb-16 bg-white">
       <div className="max-w-5xl mx-auto px-6">
         <div className="flex flex-col md:flex-row gap-12 items-start">
-        <div className="flex-shrink-0 -ml-8">
+        <div className="flex-shrink-0 md:-ml-8">
           <div className="w-48 h-48 rounded-full bg-gray-200 overflow-hidden border-4 border-gray-100">
             <img
               src={pfp}
@@ -262,6 +263,7 @@ const Projects = () => {
       duration: 'June 2023 - August 2023',
       description:
         'Research at SF State\'s Mobile and Intelligent Computing Lab on running a MobileNetV2 CNN on a Sony Spresense microcontroller. It reached 85% accuracy on 500K samples, and L1-norm pruning cut model size by 70% with 2.5x faster inference.',
+      image: Spresense,
       tags: ['Python', 'PyTorch', 'C', 'Sony Spresense SDK', 'L1-norm pruning', 'MobileNetV2'],
       githubLink: 'https://github.com/ChesterHuey1/On-Device-Computer-Vsion-CNN',
     },
@@ -278,15 +280,11 @@ const Projects = () => {
               className="bg-white rounded-lg overflow-hidden border border-gray-200 hover:shadow-lg transition-shadow"
             >
               <div className="aspect-video bg-gray-100 overflow-hidden flex items-center justify-center">
-                {project.image ? (
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="w-full h-full object-cover"
-                  />
-                ) : (
-                  <span className="text-2xl font-bold text-gray-400">{project.title}</span>
-                )}
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-full object-cover"
+                />
               </div>
               <div className="p-6">
                 <div className="flex justify-between items-start mb-2">
@@ -338,6 +336,10 @@ const Footer = () => {
       <div className="max-w-5xl mx-auto px-6 text-center">
         <p className="text-gray-600 text-sm">
           © 2026 Chester Huey: Built with React & Tailwind CSS.
+        </p>
+        <p className="text-gray-600 text-sm mt-2">
+          <a href="https://www.flickr.com/photos/35434449@N08/48975319832" target="_blank" rel="noopener noreferrer" className="underline">Sony Spresense photo</a> by Adafruit,{' '}
+          <a href="https://creativecommons.org/licenses/by-nc-sa/2.0/" target="_blank" rel="noopener noreferrer" className="underline">CC BY-NC-SA 2.0</a>
         </p>
       </div>
     </footer>
